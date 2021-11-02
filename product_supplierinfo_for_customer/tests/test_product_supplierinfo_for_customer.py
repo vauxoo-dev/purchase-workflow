@@ -3,10 +3,10 @@
 # Copyright 2015 Tecnativa
 # Copyright 2018 ForgeFlow
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl.html).
-from odoo.tests.common import SavepointCase
+from odoo.tests.common import TransactionCase
 
 
-class TestProductSupplierinfoForCustomer(SavepointCase):
+class TestProductSupplierinfoForCustomer(TransactionCase):
     @classmethod
     def setUpClass(cls):
         super(TestProductSupplierinfoForCustomer, cls).setUpClass()
